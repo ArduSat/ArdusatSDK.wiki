@@ -1,4 +1,4 @@
-The SensorSDK provides multiple structures for handling data coming from the sensors. Each structure corresponds to a physical quantities you can measure with the SensorSDK. The SDK provides high level functions for obtaining values from the sensors, using these predefined structures.
+The SensorSDK provides multiple structures for handling data coming from the sensors. Each structure corresponds to a physical quantity you can measure with the SensorSDK. The SDK provides high level functions for obtaining values from the sensors, using these predefined structures.
 
 In this document you will learn what structure to use, and how to obtain values from the SDK using these structures.
 
@@ -51,7 +51,7 @@ The second line is calling the function `readTemperature`, providing it with a p
  
 ## Using fields of the data structures to obtain your data
 
-These structures are formatted in C, they have fields. Using these fields you can access the value you need to obtain from the sensor. Here is the list of the fields you can obtain in each of the structures.
+These structures are formatted in C, they have fields. Using these fields you can access the exact value you want to obtain from the sensor. Here is the list of the fields you can have access to, in each of the structures.
 
 | Name in C | Fields |
 |---|:--|
