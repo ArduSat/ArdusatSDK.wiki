@@ -81,3 +81,12 @@ Ardusat Hardware.
     | `SA,2` | Set no pincode |
     | `SU,96` | Change baudrate to 9600 |
     | `---` | Leave command mode |
+
+### Notes
+* The BlueSMiRF seems to work more consistently when using 5v instead of just 3.3v.
+* Sometimes, if it starts acting quirky, just turning it off and back on again fixes any problems.
+* It is unlikely you will have this problem, but you must allow the bluetooth module to restart
+  between uploading sketches to the Arduino multiple times with different baud rates. If you change
+  the baud rate and upload the sketch, then change the baud rate again and upload the new sketch,
+  only the first baud rate will take affect. You must turn the bluetooth module off in between
+  changing the baud rate more than once.
