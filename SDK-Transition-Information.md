@@ -1,7 +1,7 @@
 # Overview
 The ArdusatSDK has recently gone through some major updates to make it more robust, and easier to use. However, this means that there were a few changes that had to be made that affected the interface. This page will try and be a comprehensive guide as to how to update any existing Arduino sketches you might have that used the ArdsuatSDK **before June 20, 2016**, to be compatible with the latest ArdusatSDK. From here on out, the SDK that existed before June 20 will be referred to as *SDKv1*, and the SDK that has since been released will be referred to as *SDKv2*.
 
-One of the primary changes was making the SDK more object oriented as this makes the interface friendlier and is a best practice. Each of the physical sensors we provide are contained within sensor objects that encapsulate any functionality you might want. In addition, the SDK is now smart enough to be able to distinguish between the sensor break out boards and the SpaceBoard, so you will not need to do anything special for your sketches to work with either set of hardware.
+One of the primary changes was making the SDK more object oriented as this makes the interface friendlier and is a best practice. Each of the physical sensors we provide are contained within sensor objects that encapsulate any functionality you might want. In addition, the SDK is now smart enough to be able to distinguish between the sensor break out boards and the SpaceBoard, so you will not need to do anything special for your sketches to work with either set of hardware. There has also been a handful of advance configurations and new functionality added to the SDK which is explained in the [README](https://github.com/ArduSat/ArdusatSDK#ardusat-sdk).
 
 # Sensor Basics
 There are no longer special functions for each sensor type like `beginTemperatureSensor`, `readTemperature`, or `temperatureToJSON`. All sensor types use the same handful of functions:
@@ -65,8 +65,8 @@ void loop(void) {
 
 There are more examples of how to use SDKv2 in the [GitHub repository](https://github.com/ArduSat/ArdusatSDK/tree/master/examples).
 
-# General Find/Replace Changes
-If you have any sketches that no longer work with the latest SDK, you should be able to update your sketch with a few minimal changes. This should be a comprehensive list of everything you might need to update, but make sure to pay close attention to the names of your variables.
+# Updating a SDKv1 sketch for SDKv2
+If you have any sketches that no longer work with the latest SDK, you should be able to update your sketch with a few minimal changes. This should be a comprehensive list of everything you might need to update, but make sure to pay close attention to the names of your variables. Simply replace anything you see in the "Find" column with the accompanying line in the "Replace" column. After you have successfully done this, your SDKv1 sketch should work with SDKv2.
 
 | Find | Replace |
 | --- | --- |
@@ -139,6 +139,6 @@ void loop(void) {
 }
 ```
 
-# Need More Help
-If you're still having trouble updating one of your old sketches to work with the latest SDK, please get in touch with us and we will try and help. You can get in touch with us using any of the following methods:
-* Our [Community Discussion Board](https://community.ardusat.com/c/support)
+
+# Need More Help?
+If you're still having trouble updating one of your old sketches to work with the latest SDK, please get in touch with us and we will try and help. You can get in touch with us using our [Community Discussion Board](https://community.ardusat.com/c/support).
